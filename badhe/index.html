@@ -560,7 +560,7 @@ $("letter").innerHTML = `
   <div class="l-title">Wedding Invitation</div>
   ${guest ? `<div class="l-greet">Dear ${guest.replace(/[<>&]/g, "")},</div>` : ""}
   ${rule}
-  <p class="rel"><i>With the blessings of</i> <span class="late">${diya}${CONFIG.groomMother}</span><br>${CONFIG.groomFather}<br><i>joyfully invites you to the wedding of his son</i></p>
+  <p class="rel">${CONFIG.groomFather}<br>&amp; <span class="late">${diya}${CONFIG.groomMother}</span><br><i>joyfully invite you to the wedding of their son</i></p>
   <div class="who">${CONFIG.groom}</div>
   <div class="amp">with</div>
   <div class="who">${CONFIG.bride}</div>
